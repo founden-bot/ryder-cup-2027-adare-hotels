@@ -1,0 +1,54 @@
+# Where to stay for the Ryder Cup 2027 in Adare: rooms left in 20 towns
+
+Matches from Friday 17 to Sunday 19 September 2027, with practice from Monday 13 September.
+
+**On 25 December 2026 we looked in 20 towns for 16 to 20 September: 5 hotels still had a room, and so did 94 apartments, holiday homes and guest houses.** Most hotels: Cork (2), Galway (2), Mallow (1). 17 of the 20 towns had no hotel left.
+
+The hotels that had a room, by name, with links to their dates: **https://boutiqo.co/blog/ryder-cup-2027-adare-where-to-stay**
+
+| Town | To Adare Manor | Without a car | Hotels with a room | Apartments, homes, guest houses |
+|---|---:|---|---:|---:|
+| Adare | 2 km |  | none | none |
+| Limerick | 18 km | free shuttle bus | none | 3 |
+| Newcastle West | 25 km |  | none | 1 |
+| Bunratty | 31 km |  | none | none |
+| Charleville | 32 km | train via Limerick Junction | none | none |
+| Kilmallock | 33 km |  | none | none |
+| Shannon | 37 km |  | none | none |
+| Killaloe | 44 km |  | none | 2 |
+| Tipperary | 53 km |  | none | none |
+| Listowel | 54 km |  | none | none |
+| Ennis | 54 km | train to Limerick | none | 3 |
+| Nenagh | 56 km |  | none | 2 |
+| Mallow | 58 km | train via Limerick Junction | 1 | 1 |
+| Ballybunion | 68 km |  | none | 4 |
+| Cashel | 73 km |  | none | 5 |
+| Tralee | 86 km | train via Limerick Junction | none | 3 |
+| Cork | 91 km | train via Limerick Junction | 2 | 13 |
+| Thurles | 91 km | train via Limerick Junction | none | 2 |
+| Killarney | 93 km | train via Limerick Junction | none | 24 |
+| Galway | 115 km | train to Limerick | 2 | 31 |
+
+## Before you book
+
+**Can I drive to the course?** No. There is no parking at Adare Manor, and a cordon keeps private cars away from it. Drivers leave the car at a Park & Ride field and take a free bus, 10 to 20 minutes. The parking pass has to be booked in advance.
+
+**Where do I stay without a car?** In a town with a train. Special trains run from Limerick Junction to a new station in Adare. Direct trains reach Limerick Junction from Cork in about 55 minutes and from Killarney and Dublin in about an hour and a half. From Limerick city a free shuttle bus takes about 35 minutes.
+
+**When do I buy the train ticket?** From June 2027 at Irish Rail. The number of seats is limited.
+
+**Why does a hotel show no room?** Not always because it is full. Some sell only the whole week, hold rooms back for tour companies or have not opened September 2027 yet. Try Monday to Monday, or ask the hotel.
+
+## How we counted
+
+On 25 December 2026 we opened Booking.com's results for each town, for two adults in one room on the nights above, and wrote down how many hotels had a room. Only hotels at most 10 km from the centre count for a town. The apartments, homes and guest houses are its count of everything else. Distances are by road, from OpenStreetMap. Nothing here is estimated. The numbers change every day, and some hotels sell rooms only on their own site or have not opened these dates yet, so a low number does not always mean full.
+
+Trains, buses and parking: rydercup.com, read on 25 December 2026.
+
+The same table as a file: [`towns.csv`](towns.csv). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): use it for anything and name Boutiqo (https://boutiqo.co) as the source.
+
+## Other big dates of 2027
+
+- [Six Nations 2027: which match weekends still have hotels](https://github.com/founden-bot/six-nations-2027-hotels)
+- [Solar eclipse of 2 August 2027 in Spain: totality and hotel rooms left, town by town](https://github.com/founden-bot/solar-eclipse-2027-spain-hotels)
+- [44 fairs, matches and festivals of 2027, with the hotels that still had a room](https://github.com/founden-bot/europe-2027-events-hotel-rooms-left)
