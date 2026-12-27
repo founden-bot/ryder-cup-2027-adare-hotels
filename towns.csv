@@ -1,0 +1,21 @@
+town,area,km_by_road,without_a_car,hotels_with_a_room,other_places_with_a_room,checkin,checkout,looked_on
+Adare,County Limerick,1.6,,0,0,2027-09-16,2027-09-20,2026-12-25
+Limerick,County Limerick,18.1,free shuttle bus,0,3,2027-09-16,2027-09-20,2026-12-25
+Newcastle West,County Limerick,25.4,,0,1,2027-09-16,2027-09-20,2026-12-25
+Bunratty,County Clare,30.5,,0,0,2027-09-16,2027-09-20,2026-12-25
+Charleville,County Cork,31.5,train via Limerick Junction,0,0,2027-09-16,2027-09-20,2026-12-25
+Kilmallock,County Limerick,32.9,,0,0,2027-09-16,2027-09-20,2026-12-25
+Shannon,County Clare,36.7,,0,0,2027-09-16,2027-09-20,2026-12-25
+Killaloe,County Clare,43.7,,0,2,2027-09-16,2027-09-20,2026-12-25
+Tipperary,County Tipperary,53.1,,0,0,2027-09-16,2027-09-20,2026-12-25
+Listowel,County Kerry,53.9,,0,0,2027-09-16,2027-09-20,2026-12-25
+Ennis,County Clare,54.1,train to Limerick,0,3,2027-09-16,2027-09-20,2026-12-25
+Nenagh,County Tipperary,56.0,,0,2,2027-09-16,2027-09-20,2026-12-25
+Mallow,County Cork,57.5,train via Limerick Junction,1,1,2027-09-16,2027-09-20,2026-12-25
+Ballybunion,County Kerry,68.3,,0,4,2027-09-16,2027-09-20,2026-12-25
+Cashel,County Tipperary,72.8,,0,5,2027-09-16,2027-09-20,2026-12-25
+Tralee,County Kerry,85.9,train via Limerick Junction,0,3,2027-09-16,2027-09-20,2026-12-25
+Cork,County Cork,91.0,train via Limerick Junction,2,13,2027-09-16,2027-09-20,2026-12-25
+Thurles,County Tipperary,91.1,train via Limerick Junction,0,2,2027-09-16,2027-09-20,2026-12-25
+Killarney,County Kerry,93.4,train via Limerick Junction,0,24,2027-09-16,2027-09-20,2026-12-25
+Galway,County Galway,114.8,train to Limerick,2,31,2027-09-16,2027-09-20,2026-12-25
