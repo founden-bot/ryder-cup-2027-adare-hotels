@@ -4,6 +4,8 @@ Matches from Friday 17 to Sunday 19 September 2027, with practice from Monday 13
 
 **On 25 December 2026 we looked in 20 towns for 16 to 20 September: 5 hotels still had a room, and so did 94 apartments, holiday homes and guest houses.** Most hotels: Cork (2), Galway (2), Mallow (1). 17 of the 20 towns had no hotel left.
 
+Made by Boutiqo (https://boutiqo.co), a comparison site for small hotels in Europe, from its own checks. How we checked is at the end.
+
 The hotels that had a room, by name, with links to their dates: **https://boutiqo.co/blog/ryder-cup-2027-adare-where-to-stay**
 
 | Town | To Adare Manor | Without a car | Hotels with a room | Apartments, homes, guest houses |
