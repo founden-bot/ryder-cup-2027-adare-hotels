@@ -8,6 +8,8 @@ Made by Boutiqo (https://boutiqo.co), a comparison site for small hotels in Euro
 
 The hotels that had a room, by name, with links to their dates: **https://boutiqo.co/blog/ryder-cup-2027-adare-where-to-stay**
 
+**Prices** are not written here, because they change by the hour. Today's rooms and prices, town by town, hotels and holiday homes: **https://boutiqo.co/blog/ryder-cup-2027-adare-where-to-stay#prices**
+
 | Town | To Adare Manor | Without a car | Hotels with a room | Apartments, homes, guest houses |
 |---|---:|---|---:|---:|
 | Adare | 2 km |  | none | none |
@@ -33,11 +35,11 @@ The hotels that had a room, by name, with links to their dates: **https://boutiq
 
 ## Hotels that had a room, by name
 
-Up to eight in each place, the ones guests rate best first, with free cancellation where we saw it offered. The link opens them on these nights.
+Up to eight in each place, the ones guests rate best first, with free cancellation where we saw it offered. The first link opens them on these nights, the second a map of what can be booked there today, with prices.
 
-- **[Cork](https://boutiqo.co/blog/ryder-cup-2027-adare-where-to-stay#cork):** Ennismore House; Ashley Hotel (free cancellation)
-- **[Galway](https://boutiqo.co/blog/ryder-cup-2027-adare-where-to-stay#galway):** The Continental Boutique Residence (free cancellation); The Snug Townhouse
-- **[Mallow](https://boutiqo.co/blog/ryder-cup-2027-adare-where-to-stay#mallow):** N20 Inn Bed and Breakfast
+- **[Cork](https://boutiqo.co/blog/ryder-cup-2027-adare-where-to-stay#cork):** Ennismore House; Ashley Hotel (free cancellation). [Today's rooms and prices in Cork](https://boutiqo.co/blog/ryder-cup-2027-adare-where-to-stay#prices-cork)
+- **[Galway](https://boutiqo.co/blog/ryder-cup-2027-adare-where-to-stay#galway):** The Continental Boutique Residence (free cancellation); The Snug Townhouse. [Today's rooms and prices in Galway](https://boutiqo.co/blog/ryder-cup-2027-adare-where-to-stay#prices-galway)
+- **[Mallow](https://boutiqo.co/blog/ryder-cup-2027-adare-where-to-stay#mallow):** N20 Inn Bed and Breakfast. [Today's rooms and prices in Mallow](https://boutiqo.co/blog/ryder-cup-2027-adare-where-to-stay#prices-mallow)
 
 ## Before you book
 
