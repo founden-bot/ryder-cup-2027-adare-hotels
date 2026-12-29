@@ -29,6 +29,14 @@ The hotels that had a room, by name, with links to their dates: **https://boutiq
 | Killarney | 93 km | train via Limerick Junction | none | 24 |
 | Galway | 115 km | train to Limerick | 2 | 31 |
 
+## Hotels that had a room, by name
+
+Up to eight in each place, the ones guests rate best first, with free cancellation where we saw it offered. The link opens them on these nights.
+
+- **[Cork](https://boutiqo.co/blog/ryder-cup-2027-adare-where-to-stay#cork):** Ennismore House; Ashley Hotel (free cancellation)
+- **[Galway](https://boutiqo.co/blog/ryder-cup-2027-adare-where-to-stay#galway):** The Continental Boutique Residence (free cancellation); The Snug Townhouse
+- **[Mallow](https://boutiqo.co/blog/ryder-cup-2027-adare-where-to-stay#mallow):** N20 Inn Bed and Breakfast
+
 ## Before you book
 
 **Can I drive to the course?** No. There is no parking at Adare Manor, and a cordon keeps private cars away from it. Drivers leave the car at a Park & Ride field and take a free bus, 10 to 20 minutes. The parking pass has to be booked in advance.
