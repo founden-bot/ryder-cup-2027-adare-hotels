@@ -33,6 +33,24 @@ The hotels that had a room, by name, with links to their dates: **https://boutiq
 | Killarney | 93 km | train via Limerick Junction | none | 24 |
 | Galway | 115 km | train to Limerick | 2 | 31 |
 
+## What hotels say on their own websites
+
+We opened the websites of 136 places to stay around Adare and found 13 that write about the Ryder Cup. This is what each said on 30 December 2026. Several take enquiries instead of online bookings, so write to them early.
+
+- **Gleann Fia Country House** (Killarney): Sells the whole week, 13 to 20 September 2027, at €1,137.50 a person in a twin or double room with breakfast, €2,030 for one person alone. Booked only with the house, by enquiry. Its own estimate is 1 hour 15 minutes to Adare.
+- **The Carriage Houses at Beechpark House** (Bunratty): Suites about 40 minutes by car from the course. It has few places for 13 to 19 September and asks guests to enquire soon.
+- **South Court Hotel** (Limerick): 20 minutes by car from Adare Manor. It takes enquiries for the tournament and practice days.
+- **Kilmurry Lodge** (Limerick): 20 minutes by car, with 109 rooms and 11 self-catering apartments. It takes your name now, by form or by phone.
+- **Limerick Strand Hotel** (Limerick): A 20-minute drive from Adare Manor. It strongly recommends booking early and answers questions at its reservations desk.
+- **The Rine Hotel** (Newmarket-on-Fergus): 30 to 40 minutes by car from Adare Manor, on the Dromoland estate, and about 10 minutes from Shannon Airport.
+- **Abbeyview** (Nenagh): A whole house for ten or more, about 30 miles from Adare Manor. The shortest stay is one week, arranged by enquiry.
+- **Ballykisteen Golf Hotel** (Tipperary): Just over 45 minutes by car from Adare Manor. It takes enquiries for a day, a weekend or longer.
+- **Kathleen's Country House** (Killarney): Just over an hour by car. It expects the week to fill quickly, advises booking well in advance and gives its best rates on its own website.
+- **Temple Gate Hotel** (Ennis): Has a page for Ryder Cup guests and takes enquiries.
+- **Charleville Park Hotel** (Charleville): Has a page for Ryder Cup guests and promises its best rate on its own website.
+- **The Gleneagle** (Killarney): Full for the week of 13 to 19 September. It still takes bookings for the days before and after.
+- **Woodlands House Hotel** (Adare): All its rooms are committed to the event. Ask Ryder Cup Travel Services, not the hotel.
+
 ## Hotels that had a room, by name
 
 Up to eight in each place, the ones guests rate best first, with free cancellation where we saw it offered. The first link opens them on these nights, the second a map of what can be booked there today, with prices.
